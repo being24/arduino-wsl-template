@@ -1,0 +1,26 @@
+# OS・エディタ関連
+.DS_Store
+*~
+.ycm_extra_conf.pyc
+.ropeproject
+
+# ビルド・生成物
+Build/
+build-tmp/
+*build-*
+*build*
+
+# Makefile
+Makefile
+
+# ドキュメント・デバッグ
+doc/
+debug.txt
+
+# 設定ファイル
+wifi_config.h
+
+# VSCode関連
+.vscode/c_cpp_properties.json
+.vscode/settings.json
+.vscode/arduino.json
