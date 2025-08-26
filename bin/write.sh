@@ -14,7 +14,7 @@ if [ ! -f "$ARDUINO_JSON" ]; then
   exit 1
 fi
 
-FQBN=$(jq -r '.fqbn' "$ARDUINO_JSON")
+FQBN=$(jq -r '.board' "$ARDUINO_JSON")
 if [ $? -ne 0 ]; then
   exit 1
 fi
